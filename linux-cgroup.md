@@ -56,7 +56,8 @@ CGroup有下述术语：
 
 一个css_set关联多个 cgroups 层级结构的节点时，表明需要对当前css_set下的进程进行多种资源的控制。而一个 cgroups 节点关联多个css_set时，表明多个css_set下的进程列表受到同一份资源的相同限制。
 
-#### cgroup 实现
+#### cgroup 与文件系统
+
 具体实现查看 参考资料[2](http://tech.meituan.com/cgroups.html)
 
 参考资料:  
