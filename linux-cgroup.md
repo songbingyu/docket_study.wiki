@@ -46,7 +46,7 @@ CGroup有下述术语：
 
 在创建了 cgroups 层级结构中的节点（cgroup 结构体）之后，可以把进程加入到某一个节点的控制任务列表中，一个节点的控制列表中的所有进程都会受到当前节点的资源限制。同时某一个进程也可以被加入到不同的 cgroups 层级结构的节点中，因为不同的 cgroups 层级结构可以负责不同的系统资源。所以说进程和 cgroup 结构体是一个多对多的关系。
 
-![cgroups与进程](http://tech.meituan.com/img/cgroups/2.png)
+![cgroups与进程](https://github.com/songbingyu/docket_study/blob/master/image/2.png)
 
 
 
