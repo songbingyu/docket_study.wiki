@@ -80,12 +80,17 @@ struct nsproxy {
 主要是三个系统调用
 
 clone() – 实现线程的系统调用，用来创建一个新的进程，并可以通过设计上述参数达到隔离。
+
 unshare() – 使某进程脱离某个namespace
+
 setns() – 把某进程加入到某个namespace
 
 
 ## 参考资料
 [Linux内核的namespace机制分析](http://blog.chinaunix.net/uid-20788636-id-4479145.html)
+
 [Linux Namespace机制简介](http://www.kryptosx.info/archives/1425.html)
+
 [Docker基础技术：Linux Namespace（上）](http://coolshell.cn/articles/17010.html)
+
 [NAMESPACES(7)](http://man7.org/linux/man-pages/man7/namespaces.7.html)
