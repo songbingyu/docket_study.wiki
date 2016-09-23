@@ -56,9 +56,11 @@ CGroup有下述术语：
 
 一个css_set关联多个 cgroups 层级结构的节点时，表明需要对当前css_set下的进程进行多种资源的控制。而一个 cgroups 节点关联多个css_set时，表明多个css_set下的进程列表受到同一份资源的相同限制。
 
+#### cgroup 实现
+具体实现查看 参考资料[2](http://tech.meituan.com/cgroups.html)
 
 参考资料:  
-[CGROUPS](http://man7.org/linux/man-pages/man7/cgroups.7.html)
-[Linux资源管理之cgroups简介](http://tech.meituan.com/cgroups.html) 
-[子​​​系​​​统​​​和​​​可​​​调​​​参​​​数](https://access.redhat.com/documentation/zh-CN/Red_Hat_Enterprise_Linux/6/html-single/Resource_Management_Guide/index.html#ch-Subsystems_and_Tunable_Parameters)    
-[Docker基础技术：Linux CGroup](http://coolshell.cn/articles/17049.html)  
+1. [CGROUPS](http://man7.org/linux/man-pages/man7/cgroups.7.html)  
+2. [Linux资源管理之cgroups简介](http://tech.meituan.com/cgroups.html)   
+3. [子​​​系​​​统​​​和​​​可​​​调​​​参​​​数](https://access.redhat.com/documentation/zh-CN/Red_Hat_Enterprise_Linux/6/html-single/Resource_Management_Guide/index.html#ch-Subsystems_and_Tunable_Parameters)    
+4. [Docker基础技术：Linux CGroup](http://coolshell.cn/articles/17049.html)  
