@@ -13,3 +13,5 @@
 [Linux Kernel 4.7 is released – Install it in CentOS 7 and Ubuntu 16.04](https://www.ostechnix.com/linux-kernel-4-7-released-install-centos-7-ubuntu-16-04/)
 
 [CentOS7升级内核到最新版本](http://www.centoscn.com/CentOS/config/2016/0525/7250.html)
+
+[How to Upgrade Linux Kernel to Stable 3.18.4 on CentOS 7.x](http://linoxide.com/linux-how-to/upgrade-linux-kernel-stable-3-18-4-centos/)
