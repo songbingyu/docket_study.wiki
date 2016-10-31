@@ -8,7 +8,8 @@
   6.  reboot 重启
 
 -------------------
-参考：
+参考： 
+
 [Linux Kernel 4.7 is released – Install it in CentOS 7 and Ubuntu 16.04](https://www.ostechnix.com/linux-kernel-4-7-released-install-centos-7-ubuntu-16-04/)
 
 [CentOS7升级内核到最新版本](http://www.centoscn.com/CentOS/config/2016/0525/7250.html)
